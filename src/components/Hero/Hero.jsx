@@ -7,12 +7,10 @@ function Hero({ movies }) {
     const [currentIndex, setCurrentIndex] = useState(0);
     const [fade, setFade] = useState(true);
 
-
-
     useEffect(() => {
+        if (!movies.length) return;
 
-        const Interval = setInterval(() => {
-
+        const interval = setInterval(() => {
             setFade(false);
 
             setTimeout(() => {
@@ -22,7 +20,7 @@ function Hero({ movies }) {
 
         }, 5000);
 
-        return () => clearInterval(Interval);
+        return () => clearInterval(interval);
 
     }, [movies]);
 
@@ -84,8 +82,8 @@ function Hero({ movies }) {
 
         }
         catch (error) {
-            console.error("error");
-            alert("Failer to load Movie Trailer");
+            console.error(error);
+            alert("Failed to load Movie Trailer");
 
         }
 
