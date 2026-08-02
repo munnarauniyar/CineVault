@@ -1,20 +1,20 @@
 import MovieCard from "../MovieCard/MovieCard";
 import './MovieGrid.css';
 
-function MovieGrid() {
+
+function MovieGrid({ title, movies }) {
+
     return (
         <section className="movie-section">
 
-            <h2>Trending Movies</h2>
+            <h2>{title}</h2>
 
             <div className="movie-grid">
 
-                <MovieCard />
-                <MovieCard />
-                <MovieCard />
-                <MovieCard />
-                <MovieCard />
-                <MovieCard />
+                {movies.map((movie) => (
+                    <MovieCard key={movie.id} movie={movie} />
+                ))}
+
             </div>
         </section>
     );

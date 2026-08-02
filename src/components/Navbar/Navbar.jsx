@@ -5,13 +5,14 @@ function Navbar() {
 
     return (
 
-        <nav>
-            <img className="logo" src="/CineVaultlogo(1).png" alt="cinevault logo" />
-            <NavLink to="/">Home</NavLink>
-            <NavLink to="/favorites">Favorites</NavLink>
-            <NavLink to="/search">Search</NavLink>
-            <NavLink to="/upcoming">Upcoming</NavLink>
-
+        <nav className="NavBar">
+            <img className="logo" src="/Cinevault.png" alt="cinevault logo" />
+            <div className="navlinks">
+                <NavLink to="/">Home</NavLink>
+                <NavLink to="/favorites">Favorites</NavLink>
+                <NavLink to="/search">Search</NavLink>
+                <NavLink to="/upcoming">Upcoming</NavLink>
+            </div>
         </nav>
     )
 }

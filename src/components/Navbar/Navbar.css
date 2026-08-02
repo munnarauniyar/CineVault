@@ -1,5 +1,41 @@
 .logo {
-    height: 70px;
+    height: 60px;
 
     object-fit: contain;
+
+}
+
+.NavBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0d0d0d;
+    height: 80px;
+    padding: 0 40px;
+
+}
+
+.navlinks a.active {
+    color: #ff4757;
+}
+
+.navlinks a {
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 1.05rem;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.navlinks a:hover {
+
+    color: #ff4757;
+
+}
+
+.navlinks {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
 }
