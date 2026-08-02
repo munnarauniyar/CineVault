@@ -2,10 +2,15 @@ import './hero.css';
 import { useEffect, useState } from "react";
 import tmdb from "../../api/tmdb";
 
+import { useNavigate } from "react-router-dom";
+
 function Hero({ movies }) {
 
     const [currentIndex, setCurrentIndex] = useState(0);
     const [fade, setFade] = useState(true);
+
+
+    const navigate = useNavigate();
 
     useEffect(() => {
         if (!movies.length) return;
@@ -119,7 +124,7 @@ function Hero({ movies }) {
                         ▶ Watch Trailer
                     </button>
 
-                    <button>
+                    <button onClick={() => navigate(`/movies/${movie.id}`)}>
                         ℹ️ Details
                     </button>
 
